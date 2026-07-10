@@ -1,0 +1,9 @@
+{
+  "id": "bases-masonry-view",
+  "name": "Bases Masonry View",
+  "version": "0.1.4",
+  "minAppVersion": "1.12.0",
+  "description": "Adds a natural-height masonry layout to Obsidian Bases.",
+  "author": "Andrew Martin",
+  "isDesktopOnly": false
+}

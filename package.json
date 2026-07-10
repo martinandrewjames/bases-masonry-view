@@ -1,0 +1,21 @@
+{
+  "name": "bases-masonry-view",
+  "version": "0.1.4",
+  "description": "A natural-height masonry card view for note-based Obsidian Bases.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "npm run build && npm test",
+    "test": "node test/layout.test.js && node test/load.test.js && node test/package.test.js",
+    "version": "node scripts/version-bump.js"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "bases",
+    "masonry",
+    "gallery"
+  ],
+  "author": "Andrew Martin",
+  "license": "MIT"
+}
