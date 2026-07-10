@@ -4,6 +4,8 @@ Bases Masonry View adds a natural-height masonry card layout to [Obsidian Bases]
 
 This makes it useful for clipping libraries, visual research, recipes, films, people, products, reference boards, and other collections where images have different aspect ratios.
 
+![A note-based tweet collection displayed in the masonry view](docs/bases-masonry-view.png)
+
 ## Features
 
 - Natural-height cards placed into the currently shortest column
